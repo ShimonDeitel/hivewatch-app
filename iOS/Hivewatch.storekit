@@ -1,0 +1,42 @@
+{
+  "identifier": "hivewatch",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_askToBuyEnabled": false
+  },
+  "subscriptionGroups": [
+    {
+      "id": "21500000",
+      "localizations": [],
+      "name": "Hivewatch Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "1.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "hivewatch_pro_monthly",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Unlocks photo attachments and removal or monitoring status tracking.",
+              "displayName": "Hivewatch Pro",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "hivewatch_pro_monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Hivewatch Pro Monthly",
+          "subscriptionGroupID": "21500000",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
